@@ -1,0 +1,16 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# NuGet / SQLite local package binaries
+OyunDeneme/packages/
+
+# Eski SQL Server setup dosyalari
+setup/OyunSetup.msi
+setup/Veritabani_Kurulum.sql

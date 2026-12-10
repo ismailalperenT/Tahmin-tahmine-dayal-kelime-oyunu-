@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2F2969AC-68C8-4BBC-9599-5CF66B7FEA99}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>OyunDeneme</RootNamespace>
+    <AssemblyName>OyunDeneme</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <PropertyGroup />
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.SQLite">
+      <HintPath>packages\SQLite\lib\net46\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FormAdminPaneli.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAdminPaneli.Designer.cs">
+      <DependentUpon>FormAdminPaneli.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAnaMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAnaMenu.Designer.cs">
+      <DependentUpon>FormAnaMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBilgi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBilgi.Designer.cs">
+      <DependentUpon>FormBilgi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormGiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGiris.Designer.cs">
+      <DependentUpon>FormGiris.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormHakkimizda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormHakkimizda.Designer.cs">
+      <DependentUpon>FormHakkimizda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormKayit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormKayit.Designer.cs">
+      <DependentUpon>FormKayit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormNasilOynanir.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormNasilOynanir.Designer.cs">
+      <DependentUpon>FormNasilOynanir.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormKolayOyun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormKolayOyun.Designer.cs">
+      <DependentUpon>FormKolayOyun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormOyun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormOyun.Designer.cs">
+      <DependentUpon>FormOyun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormOyunBitti.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormOyunBitti.Designer.cs">
+      <DependentUpon>FormOyunBitti.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProfil.Designer.cs">
+      <DependentUpon>FormProfil.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSifreUnuttum.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSifreUnuttum.Designer.cs">
+      <DependentUpon>FormSifreUnuttum.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormSifreYenile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSifreYenile.Designer.cs">
+      <DependentUpon>FormSifreYenile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Oturum.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SKH_Hedef.cs" />
+    <Compile Include="Tema.cs" />
+    <Compile Include="VeriTabani.cs" />
+    <EmbeddedResource Include="FormAdminPaneli.resx">
+      <DependentUpon>FormAdminPaneli.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAnaMenu.resx">
+      <DependentUpon>FormAnaMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBilgi.resx">
+      <DependentUpon>FormBilgi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGiris.resx">
+      <DependentUpon>FormGiris.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormHakkimizda.resx">
+      <DependentUpon>FormHakkimizda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormKayit.resx">
+      <DependentUpon>FormKayit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormNasilOynanir.resx">
+      <DependentUpon>FormNasilOynanir.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormKolayOyun.resx">
+      <DependentUpon>FormKolayOyun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOyun.resx">
+      <DependentUpon>FormOyun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOyunBitti.resx">
+      <DependentUpon>FormOyunBitti.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProfil.resx">
+      <DependentUpon>FormProfil.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSifreUnuttum.resx">
+      <DependentUpon>FormSifreUnuttum.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSifreYenile.resx">
+      <DependentUpon>FormSifreYenile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="packages\SQLite\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets" Condition="Exists('packages\SQLite\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets')" />
+</Project>

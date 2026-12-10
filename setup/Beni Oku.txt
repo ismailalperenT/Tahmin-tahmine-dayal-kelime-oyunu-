@@ -1,0 +1,5 @@
+KURULUM TALİMATI
+
+1. setup.exe dosyasını çalıştırıp oyunu kurun.
+2. Oyun açıldığında veritabanı (%LocalAppData%\OyunDeneme\SKH_OyunDB.db) otomatik olarak oluşturulur ve otomatik giriş yapılır.
+3. Ek bir SQL Server kurulumu veya ayar gerekmez.

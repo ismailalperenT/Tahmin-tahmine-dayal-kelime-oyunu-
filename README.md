@@ -1,6 +1,6 @@
-# OyunDeneme (SKH Tahmin Oyunu)
+# Tahmin@ - Tahmine Dayalı Kelime Oyunu
 
-Sürdürülebilir Kalkınma Hedefleri (SKH) üzerine geliştirilmiş C# Windows Forms masaüstü tahmin oyunu.
+Sürdürülebilir Kalkınma Hedefleri (SKH) üzerine geliştirilmiş C# Windows Forms tahmine dayalı kelime oyunu.
 
 ## Özellikler
 - **Kurulum Gerektirmeyen Veritabanı (SQLite):** Oyun ilk açılışta `%LocalAppData%\OyunDeneme\SKH_OyunDB.db` veritabanını ve 17 SKH hedefini otomatik olarak oluşturur.
@@ -9,7 +9,7 @@ Sürdürülebilir Kalkınma Hedefleri (SKH) üzerine geliştirilmiş C# Windows 
 - **Profil ve İstatistikler:** Profil fotoğrafı yükleme, oyun geçmişi ve tahmin ortalamaları.
 
 ## Kurulum (Son Kullanıcı)
-1. `setup/setup.exe` dosyasını indirip çalıştırın.
+1. [Releases](https://github.com/ismailalperenT/Tahmin-tahmine-dayal-kelime-oyunu-/releases) bölümünden veya `setup/setup.exe` dosyasını indirip çalıştırın.
 2. Kurulum tamamlandıktan sonra oyunu başlatın; ek bir veritabanı ayarı gerekmez.
 
 ## Geliştirici Derlemesi

@@ -179,7 +179,7 @@
             this.MaximizeBox = false;
             this.Name = "FormAnaMenu";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "FormAnaMenu";
+            this.Text = "Tahmin@ - Tahmine Dayalı Kelime Oyunu";
             this.Load += new System.EventHandler(this.FormAnaMenu_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pbAvatar)).EndInit();
             this.ResumeLayout(false);

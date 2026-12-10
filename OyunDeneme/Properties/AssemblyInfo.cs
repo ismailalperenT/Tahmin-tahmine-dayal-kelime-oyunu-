@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("OyunDeneme")]
-[assembly: AssemblyDescription("")]
+[assembly: AssemblyTitle("Tahmin@ - Tahmine Dayalı Kelime Oyunu")]
+[assembly: AssemblyDescription("Sürdürülebilir Kalkınma Hedefleri (SKH) temalı tahmine dayalı kelime oyunu")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("İsmail Alperen Türköz")]
-[assembly: AssemblyProduct("OyunDeneme")]
+[assembly: AssemblyProduct("Tahmin@ - Tahmine Dayalı Kelime Oyunu")]
 [assembly: AssemblyCopyright("Copyright © 2026 İsmail Alperen Türköz")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]

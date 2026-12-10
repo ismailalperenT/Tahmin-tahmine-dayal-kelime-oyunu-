@@ -8,9 +8,9 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("OyunDeneme")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("")]
+[assembly: AssemblyCompany("İsmail Alperen Türköz")]
 [assembly: AssemblyProduct("OyunDeneme")]
-[assembly: AssemblyCopyright("Copyright ©  2025")]
+[assembly: AssemblyCopyright("Copyright © 2026 İsmail Alperen Türköz")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

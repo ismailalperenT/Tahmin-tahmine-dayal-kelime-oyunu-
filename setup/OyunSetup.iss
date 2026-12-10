@@ -5,7 +5,7 @@
 AppId={{2F2969AC-68C8-4BBC-9599-5CF66B7FEA99}
 AppName=OyunDeneme
 AppVersion=1.0
-AppPublisher=OyunDeneme
+AppPublisher=İsmail Alperen Türköz
 DefaultDirName={autopf}\OyunDeneme
 DefaultGroupName=OyunDeneme
 AllowNoIcons=yes
